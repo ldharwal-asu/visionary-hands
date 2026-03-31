@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Data (large files - use git-lfs or download separately)
+data/raw/
+data/processed/
+*.npy
+*.mp4
+*.avi
+
+# Models (large binary files - distribute via GitHub Releases or HuggingFace)
+models/*.h5
+models/*.keras
+models/*.pt
+models/scaler.npz
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+logs/
+*.log
+training_history*.png
+confusion_matrix*.png
+
+# Environment variables
+.env
+.env.*
